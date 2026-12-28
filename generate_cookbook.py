@@ -549,6 +549,9 @@ def render_recipe_page(recipe, categories=None):
 
 def render_index_page(recipes, categories):
     """Render the main index page."""
+    from datetime import datetime
+    last_updated = datetime.now().strftime("%B %d, %Y")
+
     # Collect all unique keywords for tag filters
     all_keywords = set()
     for r in recipes:
@@ -618,6 +621,7 @@ def render_index_page(recipes, categories):
 
   <footer>
     <p>Made with &#10084; from a personal recipe collection</p>
+    <p>Last updated: {last_updated}</p>
   </footer>
 
   <script src="js/search.js"></script>
