@@ -1,0 +1,218 @@
+:root {
+  --bg: #fafaf8;
+  --text: #2c2c2c;
+  --accent: #c0392b;
+  --accent-light: #e74c3c;
+  --border: #ddd;
+  --card-bg: #fff;
+  --tag-bg: #f0ede8;
+  --tag-text: #5a4e3c;
+  --max-width: 900px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--accent-light); text-decoration: underline; }
+
+header {
+  text-align: center;
+  padding: 2rem 0 1rem;
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: normal;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+}
+
+header p { color: #666; margin-top: 0.5rem; }
+
+.search-box {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  font-family: inherit;
+}
+
+.tag-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tag-btn {
+  padding: 0.3rem 0.8rem;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+.tag-btn:hover, .tag-btn.active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+.category-section {
+  margin-bottom: 2.5rem;
+}
+
+.category-section h2 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.recipe-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  transition: box-shadow 0.2s;
+}
+
+.recipe-card:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.recipe-card h3 {
+  font-size: 1.1rem;
+  font-weight: normal;
+  margin-bottom: 0.5rem;
+}
+
+.recipe-card h3 a { color: var(--text); }
+.recipe-card h3 a:hover { color: var(--accent); }
+
+.recipe-card .keywords {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* Recipe detail page */
+.recipe-detail {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.recipe-detail h1 {
+  font-size: 2rem;
+  font-weight: normal;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.recipe-detail h2 {
+  font-size: 1.3rem;
+  font-weight: normal;
+  color: var(--accent);
+  margin: 1.5rem 0 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.25rem;
+}
+
+.recipe-detail ul {
+  list-style: none;
+  padding: 0;
+}
+
+.recipe-detail ul li {
+  padding: 0.3rem 0;
+  border-bottom: 1px dotted #eee;
+}
+
+.recipe-detail ol {
+  padding-left: 1.5rem;
+}
+
+.recipe-detail ol li {
+  padding: 0.5rem 0;
+}
+
+.recipe-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1rem 0;
+}
+
+.recipe-tag {
+  padding: 0.2rem 0.6rem;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.notes-section {
+  background: #fdf6e3;
+  border-left: 3px solid #f39c12;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem 0;
+  color: #999;
+  font-size: 0.85rem;
+  border-top: 1px solid var(--border);
+  margin-top: 3rem;
+}
+
+.no-results {
+  text-align: center;
+  color: #999;
+  padding: 2rem;
+  font-style: italic;
+}
+
+@media print {
+  header, .search-box, .tag-filters, .back-link, footer { display: none; }
+  body { max-width: 100%; font-size: 12pt; }
+  .recipe-detail { max-width: 100%; }
+}
+
+@media (max-width: 600px) {
+  header h1 { font-size: 1.8rem; }
+  .recipe-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookbook</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Cookbook</h1>
+    <p>A collection of favorite recipes</p>
+  </header>
+
+  <main>
+    <input type="text" id="search" class="search-box" placeholder="Search recipes by name, ingredient, or keyword...">
+
+    <div class="tag-filters">
+    <button class="tag-btn" data-tag="African">African</button>
+    <button class="tag-btn" data-tag="American">American</button>
+    <button class="tag-btn" data-tag="Asian">Asian</button>
+    <button class="tag-btn" data-tag="Bacon">Bacon</button>
+    <button class="tag-btn" data-tag="Bake">Bake</button>
+    <button class="tag-btn" data-tag="Baked">Baked</button>
+    <button class="tag-btn" data-tag="Baking">Baking</button>
+    <button class="tag-btn" data-tag="Balkan">Balkan</button>
+    <button class="tag-btn" data-tag="Beans">Beans</button>
+    <button class="tag-btn" data-tag="Beef">Beef</button>
+    <button class="tag-btn" data-tag="Biscuits">Biscuits</button>
+    <button class="tag-btn" data-tag="Bread">Bread</button>
+    <button class="tag-btn" data-tag="Buffalo">Buffalo</button>
+    <button class="tag-btn" data-tag="Burger King">Burger King</button>
+    <button class="tag-btn" data-tag="Burgers">Burgers</button>
+    <button class="tag-btn" data-tag="Cabbage">Cabbage</button>
+    <button class="tag-btn" data-tag="Cajun">Cajun</button>
+    <button class="tag-btn" data-tag="Casserole">Casserole</button>
+    <button class="tag-btn" data-tag="Cevapi">Cevapi</button>
+    <button class="tag-btn" data-tag="Cheese">Cheese</button>
+    <button class="tag-btn" data-tag="Cheeseburger">Cheeseburger</button>
+    <button class="tag-btn" data-tag="Chicken">Chicken</button>
+    <button class="tag-btn" data-tag="Chili">Chili</button>
+    <button class="tag-btn" data-tag="Chorizo">Chorizo</button>
+    <button class="tag-btn" data-tag="Classic">Classic</button>
+    <button class="tag-btn" data-tag="Comfort Food">Comfort Food</button>
+    <button class="tag-btn" data-tag="Condiment">Condiment</button>
+    <button class="tag-btn" data-tag="Copycat">Copycat</button>
+    <button class="tag-btn" data-tag="Creamy">Creamy</button>
+    <button class="tag-btn" data-tag="Curry">Curry</button>
+    <button class="tag-btn" data-tag="Dinner">Dinner</button>
+    <button class="tag-btn" data-tag="Dip">Dip</button>
+    <button class="tag-btn" data-tag="Dressing">Dressing</button>
+    <button class="tag-btn" data-tag="Dumplings">Dumplings</button>
+    <button class="tag-btn" data-tag="Eggplant">Eggplant</button>
+    <button class="tag-btn" data-tag="Enchilada">Enchilada</button>
+    <button class="tag-btn" data-tag="Fast Food">Fast Food</button>
+    <button class="tag-btn" data-tag="Flatbread">Flatbread</button>
+    <button class="tag-btn" data-tag="Fried">Fried</button>
+    <button class="tag-btn" data-tag="Fries">Fries</button>
+    <button class="tag-btn" data-tag="Garlic">Garlic</button>
+    <button class="tag-btn" data-tag="Ghost Pepper">Ghost Pepper</button>
+    <button class="tag-btn" data-tag="Gibanica">Gibanica</button>
+    <button class="tag-btn" data-tag="Ginger">Ginger</button>
+    <button class="tag-btn" data-tag="Goulash">Goulash</button>
+    <button class="tag-btn" data-tag="Gravy">Gravy</button>
+    <button class="tag-btn" data-tag="Greek">Greek</button>
+    <button class="tag-btn" data-tag="Green Beans">Green Beans</button>
+    <button class="tag-btn" data-tag="Grilled">Grilled</button>
+    <button class="tag-btn" data-tag="Ground Beef">Ground Beef</button>
+    <button class="tag-btn" data-tag="Gut Health">Gut Health</button>
+    <button class="tag-btn" data-tag="Ham">Ham</button>
+    <button class="tag-btn" data-tag="Healthy">Healthy</button>
+    <button class="tag-btn" data-tag="High Protein">High Protein</button>
+    <button class="tag-btn" data-tag="Holiday">Holiday</button>
+    <button class="tag-btn" data-tag="Homemade">Homemade</button>
+    <button class="tag-btn" data-tag="Indian">Indian</button>
+    <button class="tag-btn" data-tag="Italian">Italian</button>
+    <button class="tag-btn" data-tag="Italian-American">Italian-American</button>
+    <button class="tag-btn" data-tag="Kale">Kale</button>
+    <button class="tag-btn" data-tag="Kebabs">Kebabs</button>
+    <button class="tag-btn" data-tag="Kielbasa">Kielbasa</button>
+    <button class="tag-btn" data-tag="Koljivo">Koljivo</button>
+    <button class="tag-btn" data-tag="Lamb">Lamb</button>
+    <button class="tag-btn" data-tag="Mac and Cheese">Mac and Cheese</button>
+    <button class="tag-btn" data-tag="Main Dish">Main Dish</button>
+    <button class="tag-btn" data-tag="Marinara">Marinara</button>
+    <button class="tag-btn" data-tag="Mashed Potatoes">Mashed Potatoes</button>
+    <button class="tag-btn" data-tag="McDonald&#x27;s">McDonald&#x27;s</button>
+    <button class="tag-btn" data-tag="Meat">Meat</button>
+    <button class="tag-btn" data-tag="Meatballs">Meatballs</button>
+    <button class="tag-btn" data-tag="Meatloaf">Meatloaf</button>
+    <button class="tag-btn" data-tag="Mexican">Mexican</button>
+    <button class="tag-btn" data-tag="Moussaka">Moussaka</button>
+    <button class="tag-btn" data-tag="Mustard">Mustard</button>
+    <button class="tag-btn" data-tag="Noodles">Noodles</button>
+    <button class="tag-btn" data-tag="One-Pot">One-Pot</button>
+    <button class="tag-btn" data-tag="One-pot">One-pot</button>
+    <button class="tag-btn" data-tag="Onion">Onion</button>
+    <button class="tag-btn" data-tag="Orzo">Orzo</button>
+    <button class="tag-btn" data-tag="Pasta">Pasta</button>
+    <button class="tag-btn" data-tag="Pastry">Pastry</button>
+    <button class="tag-btn" data-tag="Peas">Peas</button>
+    <button class="tag-btn" data-tag="Pepper">Pepper</button>
+    <button class="tag-btn" data-tag="Peppers">Peppers</button>
+    <button class="tag-btn" data-tag="Pickles">Pickles</button>
+    <button class="tag-btn" data-tag="Pizza">Pizza</button>
+    <button class="tag-btn" data-tag="Pork">Pork</button>
+    <button class="tag-btn" data-tag="Pot Pie">Pot Pie</button>
+    <button class="tag-btn" data-tag="Potato">Potato</button>
+    <button class="tag-btn" data-tag="Potatoes">Potatoes</button>
+    <button class="tag-btn" data-tag="Preserving">Preserving</button>
+    <button class="tag-btn" data-tag="Quick">Quick</button>
+    <button class="tag-btn" data-tag="Ranch">Ranch</button>
+    <button class="tag-btn" data-tag="Ratatouille">Ratatouille</button>
+    <button class="tag-btn" data-tag="Rice">Rice</button>
+    <button class="tag-btn" data-tag="Roasted">Roasted</button>
+    <button class="tag-btn" data-tag="Salad">Salad</button>
+    <button class="tag-btn" data-tag="Salsa">Salsa</button>
+    <button class="tag-btn" data-tag="Sandwich">Sandwich</button>
+    <button class="tag-btn" data-tag="Sarma">Sarma</button>
+    <button class="tag-btn" data-tag="Sauce">Sauce</button>
+    <button class="tag-btn" data-tag="Sausage">Sausage</button>
+    <button class="tag-btn" data-tag="Serbian">Serbian</button>
+    <button class="tag-btn" data-tag="Serbian/Balkan">Serbian/Balkan</button>
+    <button class="tag-btn" data-tag="Sheet Pan">Sheet Pan</button>
+    <button class="tag-btn" data-tag="Side Dish">Side Dish</button>
+    <button class="tag-btn" data-tag="Slava">Slava</button>
+    <button class="tag-btn" data-tag="Slow Cooker">Slow Cooker</button>
+    <button class="tag-btn" data-tag="Soup">Soup</button>
+    <button class="tag-btn" data-tag="Spaghetti">Spaghetti</button>
+    <button class="tag-btn" data-tag="Spicy">Spicy</button>
+    <button class="tag-btn" data-tag="Stew">Stew</button>
+    <button class="tag-btn" data-tag="Stir-Fry">Stir-Fry</button>
+    <button class="tag-btn" data-tag="Stuffed">Stuffed</button>
+    <button class="tag-btn" data-tag="Stuffing">Stuffing</button>
+    <button class="tag-btn" data-tag="Swahili">Swahili</button>
+    <button class="tag-btn" data-tag="Sweet">Sweet</button>
+    <button class="tag-btn" data-tag="Sweet and Sour">Sweet and Sour</button>
+    <button class="tag-btn" data-tag="Taco Bell">Taco Bell</button>
+    <button class="tag-btn" data-tag="Tomato">Tomato</button>
+    <button class="tag-btn" data-tag="Tropical">Tropical</button>
+    <button class="tag-btn" data-tag="Turkey">Turkey</button>
+    <button class="tag-btn" data-tag="Turkish">Turkish</button>
+    <button class="tag-btn" data-tag="Vegan">Vegan</button>
+    <button class="tag-btn" data-tag="Vegetarian">Vegetarian</button>
+    <button class="tag-btn" data-tag="Wedding">Wedding</button>
+    <button class="tag-btn" data-tag="Wendy&#x27;s">Wendy&#x27;s</button>
+    <button class="tag-btn" data-tag="Wheat">Wheat</button>
+    </div>
+
+  <section class="category-section">
+    <h2>Main Dishes</h2>
+    <div class="recipe-grid">
+    <div class="recipe-card" data-tags="recipes beef slow-cooker comfort-food">
+      <h3><a href="recipes/crockpot-salisbury-meatballs-with-potatoes-green-beans.html">Crockpot Salisbury Meatballs with Potatoes &amp; Green Beans</a></h3>
+      <div class="keywords">Beef, Meatballs, Slow Cooker, Comfort Food</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes beef asian stir-fry healthy high-protein">
+      <h3><a href="recipes/black-pepper-beef-noodle-bowl.html">Black Pepper Beef Noodle Bowl</a></h3>
+      <div class="keywords">Beef, Asian, Stir-Fry, Healthy, High Protein, Noodles</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken soup comfort-food">
+      <h3><a href="recipes/chicken-pot-pie-soup.html">Chicken Pot Pie Soup</a></h3>
+      <div class="keywords">Chicken, Soup, Comfort Food, Biscuits</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes beef comfort-food">
+      <h3><a href="recipes/hamburger-gravy-mashed.html">Hamburger Gravy &amp; Mashed</a></h3>
+      <div class="keywords">Beef, Comfort Food, Ground Beef, Mashed Potatoes, Gravy</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken sausage pasta one-pot cajun">
+      <h3><a href="recipes/creamy-sausage-pasta.html">Creamy Sausage Pasta</a></h3>
+      <div class="keywords">Chicken, Sausage, Pasta, One-Pot, Cajun, Creamy</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken casserole biscuits comfort-food">
+      <h3><a href="recipes/biscuit-chicken-pot-pie.html">Biscuit Chicken Pot Pie</a></h3>
+      <div class="keywords">Chicken, Casserole, Biscuits, Comfort Food, Pot Pie</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes beef pasta one-pot comfort-food">
+      <h3><a href="recipes/one-pot-chili-mac.html">One-Pot Chili Mac</a></h3>
+      <div class="keywords">Beef, Pasta, One-Pot, Chili, Comfort Food, Mac and Cheese</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes beef comfort-food classic">
+      <h3><a href="recipes/classic-meatloaf-mash.html">Classic Meatloaf + Mash</a></h3>
+      <div class="keywords">Beef, Meatloaf, Comfort Food, Classic, Mashed Potatoes</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes potato soup comfort-food">
+      <h3><a href="recipes/loaded-potato-soup.html">Loaded Potato Soup</a></h3>
+      <div class="keywords">Potato, Soup, Comfort Food, Bacon, Cheese</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes ham pasta quick creamy">
+      <h3><a href="recipes/creamy-ham-pea-pasta.html">Creamy Ham + Pea Pasta</a></h3>
+      <div class="keywords">Ham, Pasta, Quick, Creamy, Peas</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes potato salad swahili african">
+      <h3><a href="recipes/swahili-potato-salad.html">Swahili Potato Salad</a></h3>
+      <div class="keywords">Potato, Salad, African, Swahili, Side Dish</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes dinner kielbasa potatoes green-beans">
+      <h3><a href="recipes/garlic-kielbasa-bake.html">Garlic Kielbasa Bake</a></h3>
+      <div class="keywords">Kielbasa, Sheet Pan, Potatoes, Green Beans, Dinner</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken soup slow-cooker mexican">
+      <h3><a href="recipes/chicken-enchilada-soup.html">Chicken Enchilada Soup</a></h3>
+      <div class="keywords">Chicken, Soup, Slow Cooker, Mexican, Enchilada</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken pasta bake healthy high-protein">
+      <h3><a href="recipes/buffalo-chicken-pasta-bake.html">Buffalo Chicken Pasta Bake</a></h3>
+      <div class="keywords">Chicken, Pasta, Buffalo, High Protein, Healthy, Bake</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes beef pasta bake comfort-food high-protein">
+      <h3><a href="recipes/cheeseburger-pasta-bake.html">Cheeseburger Pasta Bake</a></h3>
+      <div class="keywords">Beef, Pasta, Comfort Food, Cheeseburger, High Protein, Bake</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes turkey pasta bake italian high-protein">
+      <h3><a href="recipes/million-dollar-spaghetti-bake.html">Million Dollar Spaghetti Bake</a></h3>
+      <div class="keywords">Turkey, Pasta, Italian, Spaghetti, High Protein, Bake</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken casserole comfort-food holiday high-protein">
+      <h3><a href="recipes/chicken-and-stuffing-casserole.html">Chicken and Stuffing Casserole</a></h3>
+      <div class="keywords">Chicken, Casserole, Stuffing, Holiday, Comfort Food, High Protein</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes copycat beef rice casserole">
+      <h3><a href="recipes/cheesy-beef-rice-casserole.html">Cheesy Beef &amp; Rice Casserole</a></h3>
+      <div class="keywords">Copycat, Beef, Rice, Casserole, Comfort Food</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes serbian cabbage sarma stuffed main-dish">
+      <h3><a href="recipes/homemade-sarma-slow-baked.html">Homemade Sarma (Slow-Baked)</a></h3>
+      <div class="keywords">Serbian, Cabbage, Sarma, Stuffed, Main Dish</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes serbian beef cabbage stew">
+      <h3><a href="recipes/slatki-kupus-cabbage-stew.html">Slatki Kupus (Cabbage Stew)</a></h3>
+      <div class="keywords">Serbian, Beef, Cabbage, Stew</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes beef chili comfort-food">
+      <h3><a href="recipes/beef-chili-hotpot.html">Beef Chili Hotpot</a></h3>
+      <div class="keywords">Beef, Chili, Potatoes, Casserole</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken chorizo bake dinner">
+      <h3><a href="recipes/chicken-and-chorizo-bake.html">Chicken and Chorizo Bake</a></h3>
+      <div class="keywords">Chicken, Chorizo, Potatoes, Casserole, Pork</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken rice tomato casserole">
+      <h3><a href="recipes/tomato-basil-baked-chicken-rice.html">Tomato Basil Baked Chicken &amp; Rice</a></h3>
+      <div class="keywords">Chicken, Rice, Tomato, Casserole</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes serbian beef eggplant casserole">
+      <h3><a href="recipes/serbian-musaka.html">Serbian Musaka</a></h3>
+      <div class="keywords">Serbian, Beef, Potatoes, Casserole</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes middle-eastern kebab lamb dinner">
+      <h3><a href="recipes/doner-kebabs.html">Doner Kebabs</a></h3>
+      <div class="keywords">Lamb, Beef, Turkish, Kebabs</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes indian vegetarian potato pea">
+      <h3><a href="recipes/aloo-matar.html">Aloo Matar</a></h3>
+      <div class="keywords">Vegetarian, Indian, Curry, Potato</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes asian rice curry fried-rice">
+      <h3><a href="recipes/curry-fried-rice.html">Curry Fried Rice</a></h3>
+      <div class="keywords">Vegetarian, Asian</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken stew one-pot">
+      <h3><a href="recipes/chicken-fillet-stew.html">Chicken Fillet Stew</a></h3>
+      <div class="keywords">Chicken, Stew, One-pot</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes bread balkan serbian">
+      <h3><a href="recipes/lepinje.html">Lepinje</a></h3>
+      <div class="keywords">Bread, Balkan, Serbian, Flatbread</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes balkan burek meat pastry">
+      <h3><a href="recipes/burek-with-ready-made-phyllo-meat.html">Burek with Ready-Made Phyllo (Meat)</a></h3>
+      <div class="keywords">Balkan, Meat, Pastry, Beef, Pork</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes balkan burek cheese pastry">
+      <h3><a href="recipes/burek-with-cheese-ready-made-phyllo.html">Burek with Cheese (Ready-Made Phyllo)</a></h3>
+      <div class="keywords">Balkan, Cheese, Pastry</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes balkan cevapi pizza">
+      <h3><a href="recipes/ćevap-pizza.html">Ćevap Pizza</a></h3>
+      <div class="keywords">Balkan, Cevapi, Pizza, Beef</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes serbian-balkan cevapi grilled main-dish">
+      <h3><a href="recipes/ćevapi-ćevapčići.html">Ćevapi (Ćevapčići)</a></h3>
+      <div class="keywords">Serbian/Balkan, Cevapi, Grilled, Main Dish, Pork, Beef</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes serbian-balkan cevapi grilled main-dish">
+      <h3><a href="recipes/ćevapi.html">Ćevapi</a></h3>
+      <div class="keywords">Serbian/Balkan, Cevapi, Grilled, Main Dish, Pork, Beef</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken stew one-pot">
+      <h3><a href="recipes/chicken-and-vegetable-stew.html">Chicken and Vegetable Stew</a></h3>
+      <div class="keywords">Chicken, Stew, One-pot</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken peas stew">
+      <h3><a href="recipes/chicken-with-peas.html">Chicken with Peas</a></h3>
+      <div class="keywords">Chicken, Peas, Stew</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes balkan gibanica cheese pastry">
+      <h3><a href="recipes/gibanica-with-cheese.html">Gibanica with Cheese</a></h3>
+      <div class="keywords">Balkan, Gibanica, Cheese, Pastry</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes balkan serbian gibanica cheese pastry">
+      <h3><a href="recipes/gibanica-with-yogurt.html">Gibanica with Yogurt</a></h3>
+      <div class="keywords">Balkan, Serbian, Gibanica, Cheese, Pastry</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes balkan goulash sandwich pork">
+      <h3><a href="recipes/goulash-in-a-bun.html">Goulash in a Bun</a></h3>
+      <div class="keywords">Balkan, Goulash, Sandwich, Pork</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes cabbage beef rice one-pot">
+      <h3><a href="recipes/ground-beef-with-cabbage-and-rice.html">Ground Beef with Cabbage and Rice</a></h3>
+      <div class="keywords">Beef, Cabbage, Rice, One-pot</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken rice bake one-pot">
+      <h3><a href="recipes/rice-bake-with-chicken.html">Rice Bake with Chicken</a></h3>
+      <div class="keywords">Chicken, Rice, Bake, One-pot</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes cabbage sarma stuffed main-dish">
+      <h3><a href="recipes/sarma.html">Sarma</a></h3>
+      <div class="keywords">Cabbage, Sarma, Stuffed, Main Dish, Beef, Pork</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes serbian beef stew">
+      <h3><a href="recipes/beef-goulash.html">Beef Goulash</a></h3>
+      <div class="keywords">Serbian, Beef, Stew, One-pot</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes goulash vegan stew">
+      <h3><a href="recipes/vegan-goulash.html">Vegan Goulash</a></h3>
+      <div class="keywords">Vegan, Goulash, Stew</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes cabbage stew wedding">
+      <h3><a href="recipes/wedding-cabbage.html">Wedding Cabbage</a></h3>
+      <div class="keywords">Cabbage, Stew, Wedding, Pork</div>
+    </div>
+    </div>
+  </section>
+  <section class="category-section">
+    <h2>Side Dishes</h2>
+    <div class="recipe-grid">
+    <div class="recipe-card" data-tags="recipes serbian potato garlic onion sauce">
+      <h3><a href="recipes/potatoes-in-garlic-cream-sauce.html">Potatoes in Garlic Cream Sauce</a></h3>
+      <div class="keywords">Serbian, Potato, Garlic, Onion, Sauce</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes potatoes greek side-dish">
+      <h3><a href="recipes/greek-lemon-potatoes.html">Greek Lemon Potatoes</a></h3>
+      <div class="keywords">Greek, Potato, Side Dish, Vegetarian</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes serbian potato side-dish">
+      <h3><a href="recipes/roasted-potatoes-with-onion.html">Roasted Potatoes with Onion</a></h3>
+      <div class="keywords">Serbian, Potato, Side Dish, Vegetarian</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes peas vegan one-pot">
+      <h3><a href="recipes/peas-and-potatoes.html">Peas and Potatoes</a></h3>
+      <div class="keywords">Vegan, Peas, Potato, One-pot</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes potato side-dish fried">
+      <h3><a href="recipes/garlic-parmesan-hashbrowns.html">Garlic Parmesan Hashbrowns</a></h3>
+      <div class="keywords">Potato, Side Dish, Fried</div>
+    </div>
+    </div>
+  </section>
+  <section class="category-section">
+    <h2>Soups &amp; Stews</h2>
+    <div class="recipe-grid">
+    <div class="recipe-card" data-tags="recipes serbian chicken potato soup">
+      <h3><a href="recipes/chicken-potato-soup.html">Chicken Potato Soup</a></h3>
+      <div class="keywords">Serbian, Chicken, Potato, Soup</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken soup">
+      <h3><a href="recipes/homemade-chicken-soup.html">Homemade Chicken Soup</a></h3>
+      <div class="keywords">Chicken, Soup</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken soup comfort-food">
+      <h3><a href="recipes/chicken-soup-with-orzo.html">Chicken Soup with Orzo</a></h3>
+      <div class="keywords">Chicken, Soup, Orzo, Comfort Food</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes chicken soup healthy gut-health">
+      <h3><a href="recipes/ginger-chicken-and-vegetable-soup.html">Ginger Chicken and Vegetable Soup</a></h3>
+      <div class="keywords">Chicken, Soup, Ginger, Kale, Gut Health, Healthy</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes soup dumplings">
+      <h3><a href="recipes/soup-with-dumplings.html">Soup with Dumplings</a></h3>
+      <div class="keywords">Soup, Dumplings</div>
+    </div>
+    </div>
+  </section>
+  <section class="category-section">
+    <h2>Stuffed Peppers</h2>
+    <div class="recipe-grid">
+    <div class="recipe-card" data-tags="recipes serbian peppers beef rice main-dish">
+      <h3><a href="recipes/baked-stuffed-peppers.html">Baked Stuffed Peppers</a></h3>
+      <div class="keywords">Serbian, Pepper, Beef, Rice, One-pot</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes peppers stuffed vegan">
+      <h3><a href="recipes/vegan-dry-stuffed-peppers.html">Vegan Dry-Stuffed Peppers</a></h3>
+      <div class="keywords">Vegan, Peppers, Stuffed</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes peppers stuffed vegan">
+      <h3><a href="recipes/vegan-stuffed-peppers.html">Vegan Stuffed Peppers</a></h3>
+      <div class="keywords">Vegan, Peppers, Stuffed</div>
+    </div>
+    </div>
+  </section>
+  <section class="category-section">
+    <h2>Breads &amp; Stuffing</h2>
+    <div class="recipe-grid">
+    <div class="recipe-card" data-tags="recipes challah stuffing side-dish">
+      <h3><a href="recipes/challah-bread-stuffing.html">Challah Bread Stuffing</a></h3>
+      <div class="keywords">Stuffing, Bread, Side Dish</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes italian sausage stuffing side-dish">
+      <h3><a href="recipes/italian-sausage-stuffing.html">Italian Sausage Stuffing</a></h3>
+      <div class="keywords">Sausage, Stuffing, Bread, Side Dish, Pork</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes bread baking">
+      <h3><a href="recipes/homemade-bread.html">Homemade Bread</a></h3>
+      <div class="keywords">Bread, Baking</div>
+    </div>
+    </div>
+  </section>
+  <section class="category-section">
+    <h2>Sauces &amp; Condiments</h2>
+    <div class="recipe-grid">
+    <div class="recipe-card" data-tags="recipes sauce burger condiment american">
+      <h3><a href="recipes/big-mac-sauce.html">Big Mac Sauce</a></h3>
+      <div class="keywords">Vegetarian, Sauce, Burgers, American</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes vegetarian greek sauce dip">
+      <h3><a href="recipes/tzatziki.html">Tzatziki</a></h3>
+      <div class="keywords">Vegetarian, Greek, Sauce, Dip</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes peppers condiment serbian">
+      <h3><a href="recipes/homemade-ajvar.html">Homemade Ajvar</a></h3>
+      <div class="keywords">Peppers, Eggplant, Condiment, Serbian, Preserving</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce condiment american">
+      <h3><a href="recipes/chick-fil-a-sauce.html">Chick-Fil-A Sauce</a></h3>
+      <div class="keywords">Vegetarian, Sauce, Condiment, American</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce condiment american">
+      <h3><a href="recipes/red-robin-campfire-sauce.html">Red Robin Campfire Sauce</a></h3>
+      <div class="keywords">Vegetarian, Sauce, Condiment, American</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes beans tomato sauce">
+      <h3><a href="recipes/tomato-bean-sauce.html">Tomato Bean Sauce</a></h3>
+      <div class="keywords">Beans, Tomato, Sauce</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes italian-american pickles condiment peppers">
+      <h3><a href="recipes/giardiniera.html">Giardiniera</a></h3>
+      <div class="keywords">Pickles, Condiment, Peppers, Italian-American</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat fast-food sweet-and-sour">
+      <h3><a href="recipes/wendys-sweet-and-sour-sauce.html">Wendy&#x27;s Sweet and Sour Sauce</a></h3>
+      <div class="keywords">Copycat, Fast Food, Sweet and Sour, Wendy&#x27;s</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat cajun mustard">
+      <h3><a href="recipes/mardi-gras-mustard-dressing.html">Mardi Gras Mustard Dressing</a></h3>
+      <div class="keywords">Copycat, Cajun, Mustard, Dressing</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat ranch dressing">
+      <h3><a href="recipes/ranch-dressing.html">Ranch Dressing</a></h3>
+      <div class="keywords">Copycat, Ranch, Dressing, Homemade</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat mexican salsa taco-bell">
+      <h3><a href="recipes/campfire-salsa-roja.html">Campfire Salsa Roja</a></h3>
+      <div class="keywords">Copycat, Mexican, Salsa, Taco Bell, Spicy</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat mustard spicy">
+      <h3><a href="recipes/hot-mustard-sauce.html">Hot Mustard Sauce</a></h3>
+      <div class="keywords">Copycat, Mustard, Spicy, Sauce</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat italian marinara">
+      <h3><a href="recipes/marinara-sauce.html">Marinara Sauce</a></h3>
+      <div class="keywords">Copycat, Italian, Marinara, Pasta</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat burger-key spicy">
+      <h3><a href="recipes/angry-whopper-sauce.html">Angry Whopper Sauce</a></h3>
+      <div class="keywords">Copycat, Burger King, Spicy, Sauce</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat tropical sweet">
+      <h3><a href="recipes/piña-colada-sauce.html">Piña Colada Sauce</a></h3>
+      <div class="keywords">Copycat, Tropical, Sweet, Sauce</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat ranch spicy">
+      <h3><a href="recipes/ghost-ranch-sauce.html">Ghost Ranch Sauce</a></h3>
+      <div class="keywords">Copycat, Ranch, Spicy, Ghost Pepper</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes sauce copycat fast-food burger">
+      <h3><a href="recipes/mcdonalds-fry-sauce.html">McDonald&#x27;s Fry Sauce</a></h3>
+      <div class="keywords">Copycat, Fast Food, McDonald&#x27;s, Fries, Sauce</div>
+    </div>
+    </div>
+  </section>
+  <section class="category-section">
+    <h2>Beans &amp; Preserving</h2>
+    <div class="recipe-grid">
+    <div class="recipe-card" data-tags="recipes serbian-balkan beans baked main-dish">
+      <h3><a href="recipes/serbian-baked-beans.html">Serbian Baked Beans</a></h3>
+      <div class="keywords">Serbian/Balkan, Beans, Baked, Main Dish, Pork</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes beans vegan baked">
+      <h3><a href="recipes/vegan-baked-beans.html">Vegan Baked Beans</a></h3>
+      <div class="keywords">Vegan, Beans, Baked</div>
+    </div>
+    <div class="recipe-card" data-tags="recipes serbian-balkan koljivo slava wheat">
+      <h3><a href="recipes/slavsko-žito-koljivo.html">Slavsko Žito (Koljivo)</a></h3>
+      <div class="keywords">Serbian/Balkan, Koljivo, Slava, Wheat</div>
+    </div>
+    </div>
+  </section>
+  <section class="category-section">
+    <h2>Other</h2>
+    <div class="recipe-grid">
+    <div class="recipe-card" data-tags="recipes balkan moussaka casserole">
+      <h3><a href="recipes/moussaka-simple-homemade.html">Moussaka (Simple Homemade)</a></h3>
+      <div class="keywords">Balkan, Moussaka, Casserole, Beef</div>
+    </div>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <p>Made with &#10084; from a personal recipe collection</p>
+  </footer>
+
+  <script src="js/search.js"></script>
+</body>
+</html>
