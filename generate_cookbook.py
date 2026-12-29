@@ -457,6 +457,11 @@ SEARCH_JS = """\
   const tagBtns = document.querySelectorAll('.tag-btn');
   let activeTag = null;
 
+  // Clear search on page load to prevent retaining previous entries
+  window.addEventListener('load', () => {
+    searchInput.value = '';
+  });
+
   function filter() {
     const query = (searchInput.value || '').toLowerCase();
     let visibleCount = 0;
@@ -637,7 +642,7 @@ def render_index_page(recipes, categories):
   </header>
 
   <main>
-    <input type="text" id="search" class="search-box" placeholder="Search recipes by name, ingredient, or keyword...">
+    <input type="text" id="search" class="search-box" placeholder="Search recipes by name, ingredient, or keyword..." autocomplete="off">
 
     <div class="tag-filters">
 {tag_buttons}
