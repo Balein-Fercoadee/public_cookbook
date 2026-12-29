@@ -411,15 +411,42 @@ footer {
   font-style: italic;
 }
 
+.print-button {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: inherit;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: all 0.2s;
+  z-index: 1000;
+}
+
+.print-button:hover {
+  background: var(--accent-light);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
 @media print {
-  header, .search-box, .tag-filters, .back-link, footer { display: none; }
+  header, .search-box, .tag-filters, .back-link, footer, .print-button { display: none; }
   body { max-width: 100%; font-size: 12pt; }
   .recipe-detail { max-width: 100%; }
+  .recipe-detail h1 { page-break-after: avoid; }
+  .recipe-detail h2 { page-break-after: avoid; }
+  .recipe-detail ul, .recipe-detail ol { page-break-inside: avoid; }
 }
 
 @media (max-width: 600px) {
   header h1 { font-size: 1.8rem; }
   .recipe-grid { grid-template-columns: 1fr; }
+  .print-button { bottom: 1rem; right: 1rem; padding: 0.6rem 1.2rem; font-size: 0.9rem; }
 }
 """
 
@@ -623,6 +650,8 @@ def render_index_page(recipes, categories):
     <p>Made with &#10084; from a personal recipe collection</p>
     <p>Last updated: {last_updated}</p>
   </footer>
+
+  <button class="print-button" onclick="window.print()">🖨️ Print</button>
 
   <script src="js/search.js"></script>
 </body>
