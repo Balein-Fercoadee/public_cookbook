@@ -4,6 +4,11 @@
   const tagBtns = document.querySelectorAll('.tag-btn');
   let activeTag = null;
 
+  // Clear search on page load to prevent retaining previous entries
+  window.addEventListener('load', () => {
+    searchInput.value = '';
+  });
+
   function filter() {
     const query = (searchInput.value || '').toLowerCase();
     let visibleCount = 0;
